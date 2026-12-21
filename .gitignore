@@ -17,6 +17,7 @@ upstream-catalog-issue-*.md
 .idea/
 *.swp
 *.tmp
+.codegraph/
 
 # Dependency caches (none expected, but defensive)
 node_modules/
