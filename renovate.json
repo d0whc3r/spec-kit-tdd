@@ -1,5 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "No npm dependency ships in the extension zip, so every update uses chore and never triggers a semantic-release version.",
-  "extends": ["config:recommended", ":semanticCommitTypeAll(chore)"]
+  "extends": ["config:recommended", ":semanticCommitTypeAll(chore)"],
+  "minimumReleaseAge": "3 days"
 }
