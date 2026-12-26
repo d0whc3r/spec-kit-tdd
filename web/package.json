@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "dompurify": "3.5.2",
-    "marked": "18.4.2",
+    "marked": "18.4.4",
     "mermaid": "13.0.0"
   },
   "devDependencies": {
